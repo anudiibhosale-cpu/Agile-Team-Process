@@ -31,11 +31,11 @@ Web Application
 
 | Roll No | Name | Responsibility |
 |---|---|---|
-| 01 | Student 1 | Team Leader |
-| 02 | Student 2 | Frontend Developer |
-| 03 | Student 3 | Backend Developer |
-| 04 | Student 4 | Tester |
-| 05 | Student 5 | Documentation |
+| 01 | anushka | Team Leader |
+| 02 | Shreesha | Frontend Developer |
+| 03 | Sham | Backend Developer |
+| 04 | raam | Tester |
+| 05 | sujal | Documentation |
 
 ## Agile Methodology
 This project follows Agile methodology.
